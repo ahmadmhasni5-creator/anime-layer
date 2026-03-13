@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f20d3b",
+                        "background-light": "#f8f5f6",
+                        "background-dark": "#11080a",
+                        "surface-dark": "#1d0e11",
+                        "border-dark": "#321a1e",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Be Vietnam Pro", sans-serif;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-border-dark bg-background-dark/80 backdrop-blur-md px-6 md:px-10 py-4">
+<div class="max-w-[1440px] mx-auto flex items-center justify-between gap-8">
+<div class="flex items-center gap-12">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-6">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"></path>
+</svg>
+</div>
+<h2 class="text-slate-100 text-xl font-black leading-tight tracking-tighter uppercase">ANIME LAYER</h2>
+</div>
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-slate-100 hover:text-primary transition-colors text-sm font-bold uppercase tracking-widest" href="#">Shop</a>
+<a class="text-slate-100 hover:text-primary transition-colors text-sm font-bold uppercase tracking-widest" href="#">New Arrivals</a>
+<a class="text-slate-100 hover:text-primary transition-colors text-sm font-bold uppercase tracking-widest" href="#">Collections</a>
+<a class="text-primary text-sm font-bold uppercase tracking-widest" href="#">Sale</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end items-center gap-6">
+<label class="hidden md:flex flex-col min-w-40 h-10 max-w-xs">
+<div class="flex w-full flex-1 items-stretch rounded h-full">
+<div class="text-slate-400 flex bg-surface-dark items-center justify-center pl-4 rounded-l">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-surface-dark text-slate-100 focus:ring-0 h-full placeholder:text-slate-500 px-4 rounded-r pl-2 text-sm font-normal" placeholder="Search collection..." value=""/>
+</div>
+</label>
+<div class="flex gap-3">
+<button class="flex items-center justify-center rounded size-10 bg-surface-dark text-slate-100 hover:bg-primary/20 transition-all border border-border-dark">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="flex items-center justify-center rounded size-10 bg-surface-dark text-slate-100 hover:bg-primary/20 transition-all border border-border-dark">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-[1440px] mx-auto w-full flex flex-col lg:flex-row gap-8 p-6 md:p-10">
+<aside class="w-full lg:w-64 shrink-0 flex flex-col gap-8">
+<div class="flex flex-col gap-2">
+<h1 class="text-slate-100 text-3xl font-black tracking-tight uppercase">Hoodies</h1>
+<p class="text-slate-400 text-sm font-medium">Streetwear inspired by the classics.</p>
+</div>
+<div class="flex flex-col gap-6">
+<div>
+<h3 class="text-slate-100 text-xs font-bold uppercase tracking-widest mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">filter_list</span> Filters
+                        </h3>
+<div class="flex flex-col gap-4">
+<div class="border-b border-border-dark pb-4">
+<button class="flex w-full items-center justify-between text-slate-100 py-2 group">
+<span class="text-sm font-bold uppercase tracking-tighter">Color</span>
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">expand_more</span>
+</button>
+<div class="flex flex-wrap gap-2 mt-2">
+<div class="size-6 rounded-full bg-black border border-border-dark cursor-pointer ring-offset-2 ring-offset-background-dark hover:ring-2 ring-primary"></div>
+<div class="size-6 rounded-full bg-slate-200 border border-border-dark cursor-pointer ring-offset-2 ring-offset-background-dark hover:ring-2 ring-primary"></div>
+<div class="size-6 rounded-full bg-primary border border-border-dark cursor-pointer ring-offset-2 ring-offset-background-dark hover:ring-2 ring-primary"></div>
+<div class="size-6 rounded-full bg-blue-900 border border-border-dark cursor-pointer ring-offset-2 ring-offset-background-dark hover:ring-2 ring-primary"></div>
+<div class="size-6 rounded-full bg-purple-900 border border-border-dark cursor-pointer ring-offset-2 ring-offset-background-dark hover:ring-2 ring-primary"></div>
+</div>
+</div>
+<div class="border-b border-border-dark pb-4">
+<button class="flex w-full items-center justify-between text-slate-100 py-2 group">
+<span class="text-sm font-bold uppercase tracking-tighter">Size</span>
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">expand_more</span>
+</button>
+<div class="grid grid-cols-4 gap-2 mt-2">
+<button class="h-8 border border-border-dark text-xs font-bold hover:bg-primary hover:border-primary transition-all uppercase">S</button>
+<button class="h-8 border border-border-dark text-xs font-bold hover:bg-primary hover:border-primary transition-all uppercase">M</button>
+<button class="h-8 border border-border-dark text-xs font-bold hover:bg-primary hover:border-primary transition-all uppercase">L</button>
+<button class="h-8 border border-primary bg-primary text-xs font-bold uppercase">XL</button>
+</div>
+</div>
+<div class="border-b border-border-dark pb-4">
+<button class="flex w-full items-center justify-between text-slate-100 py-2 group">
+<span class="text-sm font-bold uppercase tracking-tighter">Price Range</span>
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">expand_more</span>
+</button>
+<div class="mt-4 px-2">
+<div class="h-1 bg-border-dark w-full relative">
+<div class="absolute h-full bg-primary left-0 right-1/4"></div>
+<div class="absolute size-3 bg-slate-100 rounded-full -top-1 left-0 shadow-lg"></div>
+<div class="absolute size-3 bg-slate-100 rounded-full -top-1 right-1/4 shadow-lg"></div>
+</div>
+<div class="flex justify-between mt-3 text-[10px] font-bold text-slate-400 uppercase">
+<span>$40</span>
+<span>$120</span>
+</div>
+</div>
+</div>
+<div class="pb-4">
+<button class="flex w-full items-center justify-between text-slate-100 py-2 group">
+<span class="text-sm font-bold uppercase tracking-tighter">Style</span>
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">expand_more</span>
+</button>
+<div class="flex flex-col gap-2 mt-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="size-4 border border-border-dark group-hover:border-primary bg-surface-dark flex items-center justify-center">
+<div class="size-2 bg-primary"></div>
+</div>
+<span class="text-xs text-slate-300 font-medium uppercase tracking-tight">Oversized</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="size-4 border border-border-dark group-hover:border-primary bg-surface-dark"></div>
+<span class="text-xs text-slate-300 font-medium uppercase tracking-tight">Graphic Print</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="size-4 border border-border-dark group-hover:border-primary bg-surface-dark"></div>
+<span class="text-xs text-slate-300 font-medium uppercase tracking-tight">Minimalist</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="flex-1">
+<div class="flex items-center justify-between mb-8 pb-4 border-b border-border-dark">
+<div class="flex gap-2">
+<span class="text-slate-400 text-sm font-bold">24 Items Found</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-slate-400 text-xs font-bold uppercase tracking-widest hidden md:inline">Sort By:</span>
+<select class="bg-surface-dark border-none text-slate-100 text-xs font-bold uppercase tracking-widest rounded px-4 py-2 focus:ring-1 focus:ring-primary">
+<option>Newest First</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+<option>Trending</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-12 gap-x-6">
+<div class="flex flex-col gap-4 group">
+<div class="relative aspect-[3/4] bg-surface-dark overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Dark gray streetwear hoodie with abstract design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0uhn9lCTfSp2HxuEtpcKDTaib_7EE_zeqFxkN3XrXzaD2Aqu0giCXUIyPDdxTVrVQskxiQvnvoBlkBvLcMsKBqK3SgtgMwuy7JVuJ6eGEtq2vBNZl9FQiltB-_ACL19EJ8L7lVsUZLlIFKo0LVBDk5r7XjvpiS080hIGIZOOx6k363740HFzmxL63Y84ha-GRUDT919ntHNuKvybCBRY8nmrsK0gLjhJIYQ8g0DcIRyifbf-x37JQemoDbOToEY2WHN8GUH97cRk"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-slate-100 text-[10px] font-black uppercase px-3 py-1 tracking-widest rounded-sm">New</span>
+</div>
+<button class="absolute bottom-4 right-4 size-10 bg-primary text-slate-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center shadow-xl">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-slate-100 text-sm font-bold uppercase tracking-tighter">Phantom Horizon Oversized</h3>
+<p class="text-primary text-sm font-black">$85.00</p>
+</div>
+<p class="text-slate-500 text-xs uppercase font-bold tracking-widest">Jet Black / Silver</p>
+<div class="flex gap-1.5 mt-2">
+<div class="size-3 rounded-full bg-black border border-border-dark"></div>
+<div class="size-3 rounded-full bg-slate-400 border border-border-dark"></div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 group">
+<div class="relative aspect-[3/4] bg-surface-dark overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Red oversized hoodie with graphic print" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_XJF0xK_2Hi_32y4GdXs5Bsir4qWmP38-hPuBgopJsCauiJWn24B6gFiKbzDBslE-kr-gp45l0L8Sgyp1Jz5aQlXF72HDzU--ONzFjugYYPVWzLBN46TIifFgXakuTtWXzob4mmq2QiKJuHx3uO8ywTd7eoAi7-iyn3WVk83INACCSOPhwjN0a-iD1jGsZKNUFMPtfsb35qwHC8M_gkM1kgZck8fnhMU_PsmBkxjJ8B75c9pI2ck-OkVPW4rY5Lqtzj6ikjQeNKE"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-slate-100 text-[10px] font-black uppercase px-3 py-1 tracking-widest rounded-sm">Limited Edition</span>
+</div>
+<button class="absolute bottom-4 right-4 size-10 bg-primary text-slate-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center shadow-xl">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-slate-100 text-sm font-bold uppercase tracking-tighter">Titan Core Pullover</h3>
+<p class="text-primary text-sm font-black">$110.00</p>
+</div>
+<p class="text-slate-500 text-xs uppercase font-bold tracking-widest">Crimson Red</p>
+<div class="flex gap-1.5 mt-2">
+<div class="size-3 rounded-full bg-primary border border-border-dark"></div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 group">
+<div class="relative aspect-[3/4] bg-surface-dark overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Minimalist white hoodie with small emblem" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRYkIm72CB49WcNzMXH3mFZD9E96NZESdUigHCadN4adqDc5D0MBKEB47aH3bVUtDX9vsFbY5tYnmzZLRGVBWh5MHcEFoWuj71WCvKIOTJHOrpXlSLE3qwZWJsdvCWr4xL4Yv96Cf5cwD9Kml_auIg7ZEXamFvREVumU5riYqBqdubElqKaXfr4duiVVUd1GhuKFMIqFTAuyCdT6NhRPd8yI4Qto_at00p1TqtNG6sy3imEriVzS96pICnUKAKgphsotobc0Nw20Q"/>
+<button class="absolute bottom-4 right-4 size-10 bg-primary text-slate-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center shadow-xl">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-slate-100 text-sm font-bold uppercase tracking-tighter">Zenith Minimalist V2</h3>
+<p class="text-primary text-sm font-black">$75.00</p>
+</div>
+<p class="text-slate-500 text-xs uppercase font-bold tracking-widest">Bone White</p>
+<div class="flex gap-1.5 mt-2">
+<div class="size-3 rounded-full bg-slate-100 border border-border-dark"></div>
+<div class="size-3 rounded-full bg-slate-900 border border-border-dark"></div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 group">
+<div class="relative aspect-[3/4] bg-surface-dark overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Electric purple hoodie with back graphic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGqba0rl4CfPDeqNnqKyLUa-DrjWz-Wwjgak8CyETXjQU8Po4P0YJxexl3lRpG_3W9EzCnwvDrNFexVumsPNM8qLiAT6RFe6bwqFCf83OyAwl_L_t0tPBFEFTEcVBXHsYPHXHdz0hs_VhqmCA7xe-cU0Z5Yfc_sfYaV3jSRBOrM70kTn9qHCgdNk6Y56G4YtH4-2-fNMi1hWCYEIiUSwSfk7G3MJhESKLRrZ2Ranf7TQtTmn6BwxnxI-r65OhXJZC4fdaF0Ee1WBk"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-slate-100 text-[10px] font-black uppercase px-3 py-1 tracking-widest rounded-sm">New</span>
+</div>
+<button class="absolute bottom-4 right-4 size-10 bg-primary text-slate-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center shadow-xl">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-slate-100 text-sm font-bold uppercase tracking-tighter">Cyber District Hoodie</h3>
+<p class="text-primary text-sm font-black">$95.00</p>
+</div>
+<p class="text-slate-500 text-xs uppercase font-bold tracking-widest">Violet / Neon</p>
+<div class="flex gap-1.5 mt-2">
+<div class="size-3 rounded-full bg-purple-900 border border-border-dark"></div>
+<div class="size-3 rounded-full bg-black border border-border-dark"></div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 group">
+<div class="relative aspect-[3/4] bg-surface-dark overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Navy blue tactical hoodie" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4FbJA8bo9hJ_j6iezmDUv1wF4suENYXLBbFkABgYg162bc39PxDQbV_fgjHLIMY6SOgHBPo6qvS4oAvtNrtvZgGLCgDtDvfDRdNRPh25NHjEAeoY10wfNoCvWdqtEmnOmMuOfFpfa7DH9k392owOIfa_ANy_SqpHyyxq3OWA3I9N4ZqO8takFvxcuue1k_h0OKpw1CS4RnhxwlpXMcabGTPXukWPvKy1Oe055XVg0lIIjmAF0J89-UtNhGmSGl0qpk3mxWNUz_WA"/>
+<button class="absolute bottom-4 right-4 size-10 bg-primary text-slate-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center shadow-xl">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-slate-100 text-sm font-bold uppercase tracking-tighter">Shadow Squad Tactical</h3>
+<p class="text-primary text-sm font-black">$120.00</p>
+</div>
+<p class="text-slate-500 text-xs uppercase font-bold tracking-widest">Midnight Navy</p>
+<div class="flex gap-1.5 mt-2">
+<div class="size-3 rounded-full bg-blue-900 border border-border-dark"></div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 group">
+<div class="relative aspect-[3/4] bg-surface-dark overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Light grey athletic anime hoodie" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMe5VUVhIWg7DQCcVbdvsrupdR0wh_ocy1M9k6ypuQ6sBkk0ULh1PYSJJExmqyCFfh7PfXq5T-EFAlwG1oFw12AIZbH84P9MXIvkM2CRYj_kDmyHJbddxpT4nw9-RaWFb8KPCE3m0LbEyh1gIhKGEo6jWQ5j6EJ1nClI6V6C_cG_MX85hDYyhy2cLYZNmf_KlE1uDonztxi-sdSPy69NSfO3AA0FGQ__YaLBCWjcEXIN0rLyBfU0jJ1y2tqG6ZSfGP3BxDyN1otKE"/>
+<button class="absolute bottom-4 right-4 size-10 bg-primary text-slate-100 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center shadow-xl">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-slate-100 text-sm font-bold uppercase tracking-tighter">Drift King Racer Hoodie</h3>
+<p class="text-primary text-sm font-black">$80.00</p>
+</div>
+<p class="text-slate-500 text-xs uppercase font-bold tracking-widest">Carbon Grey</p>
+<div class="flex gap-1.5 mt-2">
+<div class="size-3 rounded-full bg-slate-500 border border-border-dark"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-20 flex justify-center gap-2">
+<button class="size-10 flex items-center justify-center border border-primary bg-primary text-slate-100 font-bold">1</button>
+<button class="size-10 flex items-center justify-center border border-border-dark text-slate-400 font-bold hover:border-primary hover:text-primary">2</button>
+<button class="size-10 flex items-center justify-center border border-border-dark text-slate-400 font-bold hover:border-primary hover:text-primary">3</button>
+<button class="size-10 flex items-center justify-center border border-border-dark text-slate-400 font-bold hover:border-primary hover:text-primary">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</main>
+<footer class="mt-20 border-t border-border-dark bg-surface-dark py-16 px-6 md:px-10">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-6">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"></path>
+</svg>
+</div>
+<h2 class="text-slate-100 text-xl font-black leading-tight tracking-tighter uppercase">ANIME LAYER</h2>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed max-w-xs">
+                        Elevating anime culture through premium heavy-weight streetwear. Designed for the community, by the community.
+                    </p>
+<div class="flex gap-4">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="text-slate-100 text-xs font-black uppercase tracking-[0.2em]">Shop</h4>
+<nav class="flex flex-col gap-3">
+<a class="text-slate-400 hover:text-slate-100 text-sm font-medium transition-colors" href="#">All Hoodies</a>
+<a class="text-slate-400 hover:text-slate-100 text-sm font-medium transition-colors" href="#">Graphic Tees</a>
+<a class="text-slate-400 hover:text-slate-100 text-sm font-medium transition-colors" href="#">Outerwear</a>
+<a class="text-slate-400 hover:text-slate-100 text-sm font-medium transition-colors" href="#">Limited Drop</a>
+</nav>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="text-slate-100 text-xs font-black uppercase tracking-[0.2em]">Support</h4>
+<nav class="flex flex-col gap-3">
+<a class="text-slate-400 hover:text-slate-100 text-sm font-medium transition-colors" href="#">Shipping &amp; Returns</a>
+<a class="text-slate-400 hover:text-slate-100 text-sm font-medium transition-colors" href="#">Sizing Guide</a>
+<a class="text-slate-400 hover:text-slate-100 text-sm font-medium transition-colors" href="#">Track Order</a>
+<a class="text-slate-400 hover:text-slate-100 text-sm font-medium transition-colors" href="#">Contact Us</a>
+</nav>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="text-slate-100 text-xs font-black uppercase tracking-[0.2em]">Newsletter</h4>
+<p class="text-slate-400 text-sm">Join the layer. Get early access to new drops.</p>
+<div class="flex w-full rounded overflow-hidden">
+<input class="bg-background-dark border-none focus:ring-0 flex-1 px-4 py-3 text-sm text-slate-100" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-slate-100 font-bold px-4 hover:brightness-110 transition-all uppercase text-[10px] tracking-widest">Join</button>
+</div>
+</div>
+</div>
+<div class="max-w-[1440px] mx-auto mt-16 pt-8 border-t border-border-dark flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 text-[10px] uppercase font-bold tracking-widest">© 2024 ANIME LAYER. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-slate-300 text-[10px] uppercase font-bold tracking-widest" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-slate-300 text-[10px] uppercase font-bold tracking-widest" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

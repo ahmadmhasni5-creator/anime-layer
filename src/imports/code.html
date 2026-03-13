@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ANIME LAYER | High-Street Fashion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f20d3b",
+                        "background-light": "#f8f5f6",
+                        "background-dark": "#0a0506",
+                        "neutral-dark": "#1a0d10",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 20s linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Scrolling Announcement Bar -->
+<div class="bg-primary text-white py-2 overflow-hidden whitespace-nowrap border-b border-primary/20">
+<div class="animate-marquee flex gap-12 items-center">
+<span class="text-xs font-bold tracking-widest uppercase">Free Shipping on Orders Above Rs 2000</span>
+<span class="text-xs font-bold tracking-widest uppercase">New Arrivals Every Week</span>
+<span class="text-xs font-bold tracking-widest uppercase">Easy Returns</span>
+<span class="text-xs font-bold tracking-widest uppercase">Free Shipping on Orders Above Rs 2000</span>
+<span class="text-xs font-bold tracking-widest uppercase">New Arrivals Every Week</span>
+<span class="text-xs font-bold tracking-widest uppercase">Easy Returns</span>
+</div>
+</div>
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-neutral-dark">
+<div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2" href="#">
+<span class="text-primary material-symbols-outlined text-3xl">tsunami</span>
+<h1 class="text-xl font-black tracking-tighter uppercase italic">Anime Layer</h1>
+</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-bold uppercase tracking-wider hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="text-sm font-bold uppercase tracking-wider hover:text-primary transition-colors" href="#">Shop</a>
+<a class="text-sm font-bold uppercase tracking-wider hover:text-primary transition-colors" href="#">Categories</a>
+<a class="text-sm font-bold uppercase tracking-wider hover:text-primary transition-colors text-primary" href="#">Sale</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center bg-slate-100 dark:bg-neutral-dark rounded px-3 py-1.5 border border-transparent focus-within:border-primary/50 transition-all">
+<span class="material-symbols-outlined text-slate-400 text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-40 placeholder:text-slate-500" placeholder="Search Style..." type="text"/>
+</div>
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-neutral-dark rounded transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-neutral-dark rounded transition-colors">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[85vh] w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Model in electric red urban hoodie looking away" style="background-image: linear-gradient(to right, rgba(10,5,6,0.9) 20%, rgba(10,5,6,0.2) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCD9lBuwfXupBxPW7l_usQ8fpASga5cfMUVXilesqTCcGR1fbcSqPFyTnbVQYdUCWrG3-QuIz3BiNU22aIZ1BYfjDhayKvrKxQ7Cg6rz1oalvU8XqTuVamxtZYosm-4xOs0c5V7gIDLdIuSLNzs2Y805pcGEdxIGMyOkEqHxhsUdNiqlLRoqFdHRZsrfxU4t8lYEJ788mrLppNovkvkoPZxbEUKlRV6KEhGBbUYbQREDK76U6S9lPqVdnSUr5_YhMSj0gnYhc5dJEI');"></div>
+<div class="relative max-w-7xl mx-auto px-4 h-full flex flex-col justify-center items-start">
+<span class="bg-primary text-white text-[10px] font-black uppercase tracking-[0.3em] px-3 py-1 mb-6">Drop 01 // 2024</span>
+<h2 class="text-6xl md:text-8xl font-black text-white leading-none tracking-tighter mb-6 uppercase">
+                    New <span class="text-primary italic">Collection</span><br/>Has Arrived
+                </h2>
+<p class="text-slate-300 text-lg md:text-xl max-w-lg mb-10 font-medium">
+                    High-street fashion inspired by neo-tokyo aesthetics. Elevate your urban style with our latest drops.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary hover:bg-primary/90 text-white px-10 py-4 font-black uppercase tracking-widest text-sm transition-all flex items-center gap-2">
+                        Shop Now <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<button class="bg-transparent border-2 border-white hover:bg-white hover:text-background-dark text-white px-10 py-4 font-black uppercase tracking-widest text-sm transition-all">
+                        Explore Collection
+                    </button>
+</div>
+</div>
+</section>
+<!-- Features Strip -->
+<section class="bg-slate-100 dark:bg-neutral-dark border-y border-slate-200 dark:border-white/5">
+<div class="max-w-7xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex items-center gap-4 justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">verified_user</span>
+<span class="text-sm font-bold uppercase tracking-wider">100% Original Products</span>
+</div>
+<div class="flex items-center gap-4 justify-center border-y md:border-y-0 md:border-x border-slate-300 dark:border-white/10 py-4 md:py-0">
+<span class="material-symbols-outlined text-primary text-3xl">payments</span>
+<span class="text-sm font-bold uppercase tracking-wider">Cash on Delivery</span>
+</div>
+<div class="flex items-center gap-4 justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">local_shipping</span>
+<span class="text-sm font-bold uppercase tracking-wider">Fast Delivery Across Pakistan</span>
+</div>
+</div>
+</section>
+<!-- Shop by Category -->
+<section class="max-w-7xl mx-auto px-4 py-20">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h3 class="text-3xl font-black uppercase tracking-tighter italic"><span class="text-primary">01.</span> Shop by Category</h3>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<a class="group relative aspect-[3/4] overflow-hidden bg-neutral-dark" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110 opacity-70" data-alt="Close up of a premium hoodie texture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCG6P8N20u0U3MNk6speVlEyRkAXCtpxBb3befEOXWCAgKbUNIfR8BJDjbkB9zdSsWxKGPXrv_rUuIw_JIJSpoSylPXy1LZWh2yp_IPdrwrnhgG83fpzHKFZ58Oelivs9jzjhWhsbmja7v5i_OqKraNI_pUA9JRFm39VN08-F_0uq2U_k9QNPyYDzzAoS1fE7PDKiZtialIEg91ieDSiNlZ9ZbY5mndsmJ6ammtChBaCuaMwgfeXeB02ZpO4uv0E2WCW6Hqubim_WQ');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h4 class="text-xl font-black uppercase tracking-widest text-white group-hover:text-primary transition-colors">Hoodies</h4>
+</div>
+</a>
+<a class="group relative aspect-[3/4] overflow-hidden bg-neutral-dark" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110 opacity-70" data-alt="Cyberpunk style black leather jacket" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBLy-1qz2Rgz55CE0kPgtt8pGS7KI2TUFbT6lMldrhiJXou48UNYXKo2H6c8lxJnlzrQ9kmF0ieWZxMAUWJe8q0wsJUMJjL2AiEODJJFk19v4JOsSFBdVvZHAi4AXjMOHXfRrOGFv_34Zpx2OFw0ibPd3lW_s6n6z7VIW8TSrEdpruWK9RJ-OK7BDI0rmuFWP_aUDHU-qk-IlznA4PpLehi6SkFSXfBIPpqi3y_FmIbcUmkiOpF0JivwEBK6t9AIr64euSi-sQNSEk');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h4 class="text-xl font-black uppercase tracking-widest text-white group-hover:text-primary transition-colors">Jackets</h4>
+</div>
+</a>
+<a class="group relative aspect-[3/4] overflow-hidden bg-neutral-dark" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110 opacity-70" data-alt="Model wearing street wear upper shirt" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBdNxQcyGr7pRVrTOs2-z1qci2A1dn1pY8FEtBxOevQ0aMDn-IH0HQsGxxO2NDZXrGvhwlmXOnNi3Jz1AOFQTtUnLbty5ElE6Kj1wAUuC-LICWPv4dbz3j-A-_2IADgkoJzeierNsJ9FM_fTz8pPhM0K-zYn_9JePT2Tx-S7OXbnP2URLpb-gL0iVMLsKZY4M0uWtbNdrhNo2_g4auHRsD-Kt4WLQV6ui6B51JOAb1QmtB2grlSs6khJ28ymJp43LdNuEamRLJsFT0');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h4 class="text-xl font-black uppercase tracking-widest text-white group-hover:text-primary transition-colors">Uppers</h4>
+</div>
+</a>
+<a class="group relative aspect-[3/4] overflow-hidden bg-neutral-dark" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110 opacity-70" data-alt="Minimalist urban sweatshirt on hanger" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC4rIlkBJ5BayxXuq81jvYn8JuQD2nTecZ24xAmisO5iQRtxwEVBoYcEhkq8g0w9HhaEnGY26w9ia90uoqVm9I7sECdmN57ncTiYddhny3TtjmYjZuTEV4lgi9_GZ_VPf3nCxn5vSzoOnaIc9ZqUJK64scZkzcXQkkZLd0DVod04c_H1f9mkGW-LFG34_Mh03BLJVlUTAPL3RGQ8JbV17JYbNUagSKCK0q95ev50QIFzwjWWp7xWcnvQ6WRTsXE8_B7ptQRrK4uQIE');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h4 class="text-xl font-black uppercase tracking-widest text-white group-hover:text-primary transition-colors">Sweatshirts</h4>
+</div>
+</a>
+</div>
+</section>
+<!-- New Arrivals -->
+<section class="bg-slate-50 dark:bg-neutral-dark/30 py-20 border-y border-slate-200 dark:border-white/5">
+<div class="max-w-7xl mx-auto px-4">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h3 class="text-3xl font-black uppercase tracking-tighter italic"><span class="text-primary">02.</span> New Arrivals</h3>
+<p class="text-slate-500 mt-2 font-medium">The latest pieces from our Tokyo Lab.</p>
+</div>
+<a class="text-primary font-bold uppercase tracking-widest text-xs border-b-2 border-primary pb-1 hover:text-white hover:border-white transition-all" href="#">View All</a>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Product 1 -->
+<div class="group flex flex-col gap-4">
+<div class="relative aspect-[3/4] overflow-hidden bg-slate-200 dark:bg-neutral-dark">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Electric Red Oversized Hoodie" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBNf_OFwxSnIp9dpMoQxgdSKSktEDzxDZpp80Nr5ZPQvaU0WGAv03cAYWGIrbjwK3a_eMsnDpf6nilRfJavjqFYCvF_KtCjyD8R3XVN72lt3cLgkdiYYdWFcaE9wuE-JRzRdcFSinc_ctqzATI0ZRiWE835unr9Un7PxdM3ZTcGwPFxkcm0zuELq2eYfuIW9Rk1EpOYxYpPyjLicoAueZMzWCoMhe0o0zIgdSFFNYzEOF8Hxe7XYtofwk48h2Wc2UdtLEz9rCeudv0');"></div>
+<span class="absolute top-4 left-4 bg-primary text-white text-[10px] font-bold px-2 py-1 uppercase">New Drop</span>
+<button class="absolute bottom-4 right-4 bg-white dark:bg-background-dark p-2 rounded-full shadow-xl opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<h4 class="font-bold text-sm md:text-base uppercase group-hover:text-primary transition-colors">Electric Red Hoodie</h4>
+<p class="text-primary font-black mt-1">Rs 2,500</p>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group flex flex-col gap-4">
+<div class="relative aspect-[3/4] overflow-hidden bg-slate-200 dark:bg-neutral-dark">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Cyber Tech Jacket in Black" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB70I39-h0CaATMm4nLr4bmpEx25esjZVY8QLcsb7IbEf3ive8XLk6IFwZYhwjXn9utrwjdDgqIp9EeUTd9aWtaeaCbrE5aQwBpNyyI9WIIUkRM-GUWK5FSe5w22AJ4uwrfUcPk58Za2QO5nymAc42ftf-Q6rAIWYTlkPplHN8raeQQxVnyO99vhOMulNaxm-DXp6LtNHLkpWg7LktOF7gdXPvxgjaDdvk_85BEoC4ufGgFLUYX2aGnmCcML3Kg7V4mv96RL1J9xVQ');"></div>
+<button class="absolute bottom-4 right-4 bg-white dark:bg-background-dark p-2 rounded-full shadow-xl opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<h4 class="font-bold text-sm md:text-base uppercase group-hover:text-primary transition-colors">Cyber Jacket</h4>
+<p class="text-primary font-black mt-1">Rs 4,500</p>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group flex flex-col gap-4">
+<div class="relative aspect-[3/4] overflow-hidden bg-slate-200 dark:bg-neutral-dark">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Ninja Style Sweatshirt" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCa3lYJhkiL3henKoTzUqllSUyap4RuOq1D8Km9lM9RU0LvL3r9SMFz4yzitupwZ0MPULsjYD6q_--90K_DJ0fp_FokHhQHnR1weSkQnSm5c864baW6SZrgUqoDCTd69yREOnT7sfbIm5Gb6pSdWza7JSHxVfRtc3xd-JegG3tEHng-3T7TD7B3rfBo_ZRzT2HKS4kafpKPX3oYMTsS13hNOMgklqoV7oj-Mp1nIV1MfbCCNHelHlwYl9F0AA-dasOsOayiAfzP8yE');"></div>
+<button class="absolute bottom-4 right-4 bg-white dark:bg-background-dark p-2 rounded-full shadow-xl opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<h4 class="font-bold text-sm md:text-base uppercase group-hover:text-primary transition-colors">Ninja Sweatshirt</h4>
+<p class="text-primary font-black mt-1">Rs 3,200</p>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group flex flex-col gap-4">
+<div class="relative aspect-[3/4] overflow-hidden bg-slate-200 dark:bg-neutral-dark">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Mecha Inspired Techwear Upper" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBm6UENshcQebXlx-ou_qxZvilvp5LcHEcvYHtXAaq5bVo8xitRrMP74ny_StwtVnWw0IqCo7KQacHLYzR6BNtKsO603ZgQX34tvdAt90ySYhcBbPfbF4VC5AUR-8ecVxW-lDJG1bwrjQSmYILS2wL9Tg4PowEcD_Dx2fXn6ITIGV1QhiKWF6dUlEbOSZORseicOQX26zc_NZdguvMsPeu2ThekDdGAgscAyTUTpILCuCKVrwsjlTmaV7gnrofcNoFD-u-KiLRdsLM');"></div>
+<button class="absolute bottom-4 right-4 bg-white dark:bg-background-dark p-2 rounded-full shadow-xl opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<h4 class="font-bold text-sm md:text-base uppercase group-hover:text-primary transition-colors">Mecha Upper</h4>
+<p class="text-primary font-black mt-1">Rs 3,800</p>
+</div>
+</div>
+<!-- Product 5 -->
+<div class="group flex flex-col gap-4">
+<div class="relative aspect-[3/4] overflow-hidden bg-slate-200 dark:bg-neutral-dark">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Urban Streetwear Hoodie" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDJ48QcLo_BqfoxVh2x-w-4S9cYb7Yjop2HAU_vCpqVxY2WOE1p6Ibw_NKSq7UJHQhJX-qJ_05Nye0otqi-7Bd37MCezttCY8QmPNFV9sjd39bAR9QPqeAs3EXaz_KAybA3cPtKIiQJ-qVEB8DAwwilRkWZr2OVs1i_O92OUDy-plJ1H21lC4pikLUgonL9ln1XJ2AOfWypmD0Zn4X1d7HrFNp-Ro0mQtaAIpWwuNOH4SA42nPL2N2UxJS9dNJ3MDrdLfAJLyXg0bw');"></div>
+<button class="absolute bottom-4 right-4 bg-white dark:bg-background-dark p-2 rounded-full shadow-xl opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<h4 class="font-bold text-sm md:text-base uppercase group-hover:text-primary transition-colors">Urban Hoodie</h4>
+<p class="text-primary font-black mt-1">Rs 2,800</p>
+</div>
+</div>
+<!-- Product 6 -->
+<div class="group flex flex-col gap-4">
+<div class="relative aspect-[3/4] overflow-hidden bg-slate-200 dark:bg-neutral-dark">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Pro Gamer Gaming Jacket" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDB4E18DUix8YlwUqAdGfbL8rrmgp7u35Pr8csbBBT_FkS5HaU2Ptq1XDxlhrwwqfsu5M5WasimCmVOWnRrXqFHhI9Vj0X0ha1f6xB5uIyGzceRdiNuQLeOFa6ms3A46GlNhfQpJjJzXKxE_sgVeEmxwQuRh3UPLaooc1uQqcSVbWeurTFEdutKWSo58Z7Je5hL6zunqaa7nsEOsanppBfgtXDw6nhUnOlKt_80PwzKV8iCiLkTQpr3yhsNyK_FUTXCYw6uJg_UXII');"></div>
+<button class="absolute bottom-4 right-4 bg-white dark:bg-background-dark p-2 rounded-full shadow-xl opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<h4 class="font-bold text-sm md:text-base uppercase group-hover:text-primary transition-colors">Gamer Jacket</h4>
+<p class="text-primary font-black mt-1">Rs 5,000</p>
+</div>
+</div>
+<!-- Product 7 -->
+<div class="group flex flex-col gap-4">
+<div class="relative aspect-[3/4] overflow-hidden bg-slate-200 dark:bg-neutral-dark">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Anime Style Printed Sweatshirt" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDHui03Cf4uMSzmSVUbVAKg-upQsCrl6CKYYOw9oKfUaqbZfbnRtk5ZKzp_y_FWBnR1Li4K2LmFXjfF1RM8HxNhyj4RWssPBQsCB0Es57ZAQHWm7zZHkVU5l8P5sJrGeGSRl5cIQtFgwxLQaBg6MuH2dxmh8NOmT901QY3TBl-m5oODCJjoTpWZEsV59oAgmJfCPBilquMZ_mNFFDpogBuX_2IXyqOtH6dW9bmXtJTlArXIux0InnkYpIlR9_gYUUaGsP0oDvI4SE4');"></div>
+<button class="absolute bottom-4 right-4 bg-white dark:bg-background-dark p-2 rounded-full shadow-xl opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<h4 class="font-bold text-sm md:text-base uppercase group-hover:text-primary transition-colors">Anime Print Sweatshirt</h4>
+<p class="text-primary font-black mt-1">Rs 3,000</p>
+</div>
+</div>
+<!-- Product 8 -->
+<div class="group flex flex-col gap-4">
+<div class="relative aspect-[3/4] overflow-hidden bg-slate-200 dark:bg-neutral-dark">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Technical Functional Techwear Upper" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDfWxA79GNLJ7OpXbgmGMcLX9lAuZyI7wFLLqZfz2KWSG3NBdv7vVM0hDYwy7bw5ZpATpocQvT6HrcoHturhZijUu2mkQQ4CP38hXQXzweq5bMD39Rps5I-c7SjeIYv4retIIyleLqwBqBSxnmZf6CeBR-3ZhU46cVQkwO05MENciTv47CVUj_dCyzAbvWGiSoa61-IgDHBP-HNV6cDvM02i3E_AN5NyMVqw5AgNFDphDQ9cavMIlKd8Q9nmvgjEkyF7I1QW5QMEC8');"></div>
+<button class="absolute bottom-4 right-4 bg-white dark:bg-background-dark p-2 rounded-full shadow-xl opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<h4 class="font-bold text-sm md:text-base uppercase group-hover:text-primary transition-colors">Techwear Upper</h4>
+<p class="text-primary font-black mt-1">Rs 3,500</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section class="max-w-7xl mx-auto px-4 py-24 text-center">
+<div class="max-w-3xl mx-auto">
+<span class="text-primary font-black uppercase tracking-[0.4em] text-xs">Stay Updated</span>
+<h3 class="text-4xl md:text-5xl font-black uppercase italic tracking-tighter mt-4 mb-6">Join the Layer Revolution</h3>
+<p class="text-slate-500 dark:text-slate-400 mb-10 text-lg">Get early access to drops, exclusive discounts, and fashion insights directly from our design team.</p>
+<form class="flex flex-col sm:flex-row gap-2">
+<input class="flex-1 bg-slate-100 dark:bg-neutral-dark border-transparent focus:border-primary focus:ring-primary py-4 px-6 uppercase font-bold text-sm tracking-widest outline-none transition-all" placeholder="Your email address" type="email"/>
+<button class="bg-primary text-white px-10 py-4 font-black uppercase tracking-widest text-sm hover:bg-primary/90 transition-all whitespace-nowrap">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-neutral-dark pt-20 pb-10 border-t border-slate-200 dark:border-white/5">
+<div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+<div class="col-span-1 md:col-span-1">
+<a class="flex items-center gap-2 mb-6" href="#">
+<span class="text-primary material-symbols-outlined text-4xl">tsunami</span>
+<h1 class="text-2xl font-black tracking-tighter uppercase italic">Anime Layer</h1>
+</a>
+<p class="text-slate-500 text-sm leading-relaxed mb-6 font-medium">
+                    The intersection of anime culture and modern high-street fashion. Designed for the bold, the unique, and the visionaries.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 flex items-center justify-center border border-slate-300 dark:border-white/10 hover:bg-primary hover:border-primary transition-all text-slate-500 hover:text-white" href="#">
+<span class="material-symbols-outlined text-xl italic">social_leaderboard</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-slate-300 dark:border-white/10 hover:bg-primary hover:border-primary transition-all text-slate-500 hover:text-white" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="text-sm font-black uppercase tracking-widest mb-6">Quick Links</h5>
+<ul class="flex flex-col gap-3">
+<li><a class="text-sm text-slate-500 hover:text-primary transition-colors font-bold uppercase" href="#">Search</a></li>
+<li><a class="text-sm text-slate-500 hover:text-primary transition-colors font-bold uppercase" href="#">Privacy Policy</a></li>
+<li><a class="text-sm text-slate-500 hover:text-primary transition-colors font-bold uppercase" href="#">Shipping Info</a></li>
+<li><a class="text-sm text-slate-500 hover:text-primary transition-colors font-bold uppercase" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-sm font-black uppercase tracking-widest mb-6">Support</h5>
+<ul class="flex flex-col gap-3">
+<li><a class="text-sm text-slate-500 hover:text-primary transition-colors font-bold uppercase" href="#">Contact Us</a></li>
+<li><a class="text-sm text-slate-500 hover:text-primary transition-colors font-bold uppercase" href="#">Track Order</a></li>
+<li><a class="text-sm text-slate-500 hover:text-primary transition-colors font-bold uppercase" href="#">Size Guide</a></li>
+<li><a class="text-sm text-slate-500 hover:text-primary transition-colors font-bold uppercase" href="#">Returns</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-sm font-black uppercase tracking-widest mb-6">Store Info</h5>
+<ul class="flex flex-col gap-4">
+<li class="flex gap-3 items-start">
+<span class="material-symbols-outlined text-primary text-xl">location_on</span>
+<span class="text-sm text-slate-500 font-medium">Headquarters, Street Wear Block, Karachi, Pakistan</span>
+</li>
+<li class="flex gap-3 items-start">
+<span class="material-symbols-outlined text-primary text-xl">call</span>
+<span class="text-sm text-slate-500 font-medium">+92 300 0000000</span>
+</li>
+<li class="flex gap-3 items-start">
+<span class="material-symbols-outlined text-primary text-xl">mail</span>
+<span class="text-sm text-slate-500 font-medium">info@animelayer.pk</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-4 pt-10 border-t border-slate-200 dark:border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-slate-400 font-bold uppercase tracking-widest">© 2024 ANIME LAYER. All Rights Reserved.</p>
+<div class="flex gap-4 opacity-50 grayscale hover:opacity-100 transition-all cursor-pointer">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="material-symbols-outlined">credit_card</span>
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+</div>
+</footer>
+</body></html>

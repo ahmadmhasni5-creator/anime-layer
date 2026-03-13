@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f20d3b",
+                        "background-light": "#f8f5f6",
+                        "background-dark": "#12080a",
+                        "surface-dark": "#1e0d11",
+                        "border-dark": "#3d1b22",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<title>Shopping Cart - ANIME LAYER</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-border-dark bg-background-dark/80 backdrop-blur-md px-6 md:px-16 lg:px-40 py-4">
+<div class="flex items-center justify-between gap-8 max-w-[1280px] mx-auto">
+<div class="flex items-center gap-12">
+<div class="flex items-center gap-3">
+<div class="text-primary">
+<svg class="w-8 h-8" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h1 class="text-xl font-black tracking-tighter uppercase italic">Anime Layer</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#">Shop</a>
+<a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#">Collections</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-6 items-center">
+<label class="hidden lg:flex relative w-full max-w-xs group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary">search</span>
+<input class="w-full bg-surface-dark border-border-dark text-slate-100 rounded pl-10 pr-4 py-2 focus:ring-1 focus:ring-primary focus:border-primary transition-all placeholder:text-slate-500" placeholder="Find your gear..."/>
+</label>
+<div class="flex gap-4">
+<button class="flex items-center justify-center rounded h-10 w-10 bg-surface-dark hover:bg-primary transition-colors group">
+<span class="material-symbols-outlined text-slate-200 group-hover:text-white">shopping_cart</span>
+</button>
+<button class="flex items-center justify-center rounded h-10 w-10 bg-surface-dark hover:bg-primary transition-colors group">
+<span class="material-symbols-outlined text-slate-200 group-hover:text-white">person</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[1280px] mx-auto px-6 md:px-16 lg:px-40 py-10 lg:py-16">
+<div class="flex flex-col lg:flex-row gap-12">
+<!-- Left Side: Cart Items -->
+<div class="flex-[2] flex flex-col gap-8">
+<div class="flex items-baseline justify-between border-b border-border-dark pb-6">
+<h2 class="text-4xl font-black italic uppercase tracking-tighter">Your Haul</h2>
+<span class="text-slate-400 font-medium">3 Items</span>
+</div>
+<div class="flex flex-col gap-1">
+<!-- Item 1 -->
+<div class="group flex flex-col sm:flex-row items-start sm:items-center gap-6 p-4 rounded-xl border border-transparent hover:border-primary/20 hover:bg-primary/5 transition-all">
+<div class="relative w-full sm:w-32 aspect-square rounded-lg overflow-hidden bg-surface-dark">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Black anime hoodie with back print" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChWxhOl4-wTeA-A5_BANjOUQ_r_nhO_xHuEEnrV3dlyeEdb2z83lSfY-2JyXxbQ0XIXjD2VPuQ3T_Drp8o9Jx1jMi-__kA_VEmf76tFvwgV77HqSJ87uhCbLVKjLe586tqBPihvh0giqplJrOsM1nkuNsVJOj_3VSjesgNuI3PFjhRs15qiIUEGHD8hjSVUK69WWGqGzg6p1PuSsAW8qX3t_TgDH0j7cce-WUcxcKdE1PS4zK2AK2ruILP3R0H0Dh3XY9aRMInVFI"/>
+</div>
+<div class="flex-1 space-y-1">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold leading-tight uppercase tracking-tight">Attack on Titan Scout Regiment Hoodie</h3>
+<button class="text-slate-500 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+<p class="text-slate-400 text-sm">Size: <span class="text-slate-100 font-bold">L</span> | Color: <span class="text-slate-100 font-bold">Midnight Black</span></p>
+<div class="pt-4 flex items-center justify-between sm:justify-start sm:gap-12">
+<div class="flex items-center border border-border-dark rounded bg-background-dark">
+<button class="px-3 py-1 text-slate-400 hover:text-primary transition-colors">-</button>
+<span class="px-4 py-1 font-bold border-x border-border-dark">1</span>
+<button class="px-3 py-1 text-slate-400 hover:text-primary transition-colors">+</button>
+</div>
+<p class="text-primary font-black text-xl">Rs. 3,500</p>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group flex flex-col sm:flex-row items-start sm:items-center gap-6 p-4 rounded-xl border border-transparent hover:border-primary/20 hover:bg-primary/5 transition-all">
+<div class="relative w-full sm:w-32 aspect-square rounded-lg overflow-hidden bg-surface-dark">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="White oversized anime graphic tee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgO-qYjHzZf2Or16r_KwL-chGcsXEefb9FYArbiymBKaCLueXsd7N6Fklms9F5uxVtVFqpNUVXADjbN5vzMVcJzomuRmhgdufEgYWcgHa3UH-28a1qKsqKyAXGy7hyGc4QQhqRLeHRBIUg4UxFgb4jRtERIV9v7RmmA3yeRxBBr6vjtLwD33Lqx_FTcEIu10gP3gW5Pgr8M40xazKl9q5zCLzT0JBjpYn3HRVHOSv7VI5ilJJuQqHm7qxJR4BVEH2ZAxI6N6w9PLU"/>
+</div>
+<div class="flex-1 space-y-1">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold leading-tight uppercase tracking-tight">Jujutsu Kaisen Satoru Gojo Tee</h3>
+<button class="text-slate-500 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+<p class="text-slate-400 text-sm">Size: <span class="text-slate-100 font-bold">M</span> | Color: <span class="text-slate-100 font-bold">Ice White</span></p>
+<div class="pt-4 flex items-center justify-between sm:justify-start sm:gap-12">
+<div class="flex items-center border border-border-dark rounded bg-background-dark">
+<button class="px-3 py-1 text-slate-400 hover:text-primary transition-colors">-</button>
+<span class="px-4 py-1 font-bold border-x border-border-dark">2</span>
+<button class="px-3 py-1 text-slate-400 hover:text-primary transition-colors">+</button>
+</div>
+<p class="text-primary font-black text-xl">Rs. 3,600</p>
+</div>
+</div>
+</div>
+</div>
+<a class="flex items-center gap-2 text-primary font-bold uppercase tracking-widest text-sm hover:underline transition-all mt-4" href="#">
+<span class="material-symbols-outlined text-base">arrow_back</span>
+                    Continue Shopping
+                </a>
+</div>
+<!-- Right Side: Order Summary -->
+<aside class="flex-1">
+<div class="sticky top-28 bg-surface-dark border border-border-dark p-8 rounded-xl shadow-2xl">
+<h3 class="text-2xl font-black uppercase tracking-tight italic mb-8 border-b border-border-dark pb-4">Order Summary</h3>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-slate-400 font-medium">
+<span>Subtotal</span>
+<span class="text-slate-100">Rs. 7,100</span>
+</div>
+<div class="flex justify-between text-slate-400 font-medium">
+<span>Shipping</span>
+<span class="text-green-500 font-bold uppercase tracking-widest text-xs">Free</span>
+</div>
+<div class="pt-4 border-t border-border-dark flex justify-between items-baseline">
+<span class="text-xl font-bold">Total</span>
+<span class="text-3xl font-black text-primary italic">Rs. 7,100</span>
+</div>
+</div>
+<div class="mb-8">
+<label class="block text-xs font-bold uppercase tracking-widest text-slate-500 mb-2">Promo Code</label>
+<div class="flex gap-2">
+<input class="flex-1 bg-background-dark border-border-dark rounded text-slate-100 placeholder:text-slate-600 focus:ring-primary focus:border-primary uppercase font-bold px-4 py-2" placeholder="SHINIGAMI20" type="text"/>
+<button class="bg-primary px-6 font-black uppercase tracking-widest text-xs hover:brightness-110 transition-all rounded">Apply</button>
+</div>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-black uppercase tracking-widest py-5 rounded-lg text-lg shadow-[0_0_30px_rgba(242,13,59,0.3)] hover:shadow-[0_0_40px_rgba(242,13,59,0.5)] transition-all flex items-center justify-center gap-3">
+                        Proceed to Checkout
+                        <span class="material-symbols-outlined">bolt</span>
+</button>
+<div class="mt-10">
+<p class="text-center text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 mb-4">Accepted Payment Methods</p>
+<div class="flex flex-wrap justify-center gap-3">
+<div class="bg-background-dark border border-border-dark px-3 py-1.5 rounded flex items-center gap-2 grayscale hover:grayscale-0 transition-all opacity-60 hover:opacity-100">
+<span class="material-symbols-outlined text-sm">payments</span>
+<span class="text-[10px] font-black uppercase">COD</span>
+</div>
+<div class="bg-[#1c004d] px-3 py-1.5 rounded flex items-center gap-2 grayscale hover:grayscale-0 transition-all opacity-60 hover:opacity-100">
+<div class="w-4 h-4 bg-white rounded-full flex items-center justify-center">
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+</div>
+<span class="text-[10px] font-black uppercase text-white">JazzCash</span>
+</div>
+<div class="bg-[#00c55d] px-3 py-1.5 rounded flex items-center gap-2 grayscale hover:grayscale-0 transition-all opacity-60 hover:opacity-100">
+<span class="material-symbols-outlined text-sm text-white">account_balance_wallet</span>
+<span class="text-[10px] font-black uppercase text-white">EasyPaisa</span>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<footer class="w-full border-t border-border-dark bg-background-dark py-12 px-6 md:px-16 lg:px-40">
+<div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3 opacity-50">
+<div class="text-primary">
+<svg class="w-6 h-6" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<span class="text-sm font-black tracking-tighter uppercase italic">Anime Layer</span>
+</div>
+<div class="flex gap-8 text-xs font-bold uppercase tracking-[0.2em] text-slate-500">
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms</a>
+<a class="hover:text-primary transition-colors" href="#">Support</a>
+</div>
+<p class="text-[10px] text-slate-600 font-medium">© 2024 ANIME LAYER CO. LTD. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+</div>
+</body></html>

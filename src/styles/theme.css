@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #f20d3b;
+  --color-background-light: #f8f5f6;
+  --color-background-dark: #0a0506;
+  --color-neutral-dark: #1a0d10;
+  --color-surface-dark: #1d0e11;
+  --color-border-dark: #321a1e;
+  --font-display: "Be Vietnam Pro", sans-serif;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
